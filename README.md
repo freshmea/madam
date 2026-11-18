@@ -66,6 +66,8 @@ Service 페이지의 `pages/service.html#book` 영역에서 『ROS2 입문』의
 - 영풍문고 종이책: https://www.ypbooks.co.kr/books/202609224911695468
 - YES24 종이책: https://www.yes24.com/product/goods/196822175
 - 알라딘 종이책: https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=403397171
+- 교보문고 종이책: https://product.kyobobook.co.kr/detail/S000221812217
+- 알라딘 전자책: https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=405097169
 - YES24 전자책: https://www.yes24.com/product/goods/196563555
 - 부크크 전자책: https://bookk.co.kr/bookStore/6aa76a46dc64fe8c7e11a5e1
 - 표지: `assets/img/books/ros2-maker-guide-cover.webp` (출판용 앞표지의 웹 표시용 사본)
@@ -74,7 +76,7 @@ Service 페이지의 `pages/service.html#book` 영역에서 『ROS2 입문』의
 
 [북센 B2B 도서 정보](https://b2b.booxen.com/b2bmall/user/main/BookView.do?itemCd=11641651) — 서점·납품용 B2B몰의 등록 정보입니다.
 
-교보문고 입점 승인 · 상품 페이지 확인 중. [교보문고 ISBN 검색](https://search.kyobobook.co.kr/search?keyword=9791122134704)에서 등록 여부를 확인할 수 있습니다.
+[교보문고 종이책 구매](https://product.kyobobook.co.kr/detail/S000221812217) · [알라딘 전자책 구매](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=405097169)
 
 구매처가 바뀌면 `pages/service.html`의 링크를 수정합니다. 책 표지는 원래 비율을 유지해 전체를 표시합니다.
 
